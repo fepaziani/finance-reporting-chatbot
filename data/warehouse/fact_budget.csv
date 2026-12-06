@@ -1,0 +1,205 @@
+month,directorate,cost_centre_code,cost_centre,nature,supplier,budget_brl,actual_brl,source_file
+2025-01-01,Atendimento,CC-310,Central de Atendimento,OPEX,Atento,1021080.03,975989.72,operacoes_atendimento_2025.xlsx
+2025-01-01,Atendimento,CC-320,Canais Digitais,OPEX,Twilio,184525.04,170928.69,operacoes_atendimento_2025.xlsx
+2025-01-01,Atendimento,CC-320,Canais Digitais,OPEX,Zendesk,149732.49,147252.28,operacoes_atendimento_2025.xlsx
+2025-01-01,Atendimento,CC-390,Pessoal Atendimento,PESSOAL,Folha de pagamento,888800.0,886400.0,pessoal_2025.csv
+2025-01-01,Operações,CC-210,Rede de Prestadores,OPEX,Rede Credenciada Sudeste,1910245.72,2254139.07,operacoes_atendimento_2025.xlsx
+2025-01-01,Operações,CC-210,Rede de Prestadores,OPEX,Rede Credenciada Sul,1394392.0,1439120.31,operacoes_atendimento_2025.xlsx
+2025-01-01,Operações,CC-220,Logística de Peças,OPEX,Loggi,263991.84,261441.64,operacoes_atendimento_2025.xlsx
+2025-01-01,Operações,CC-230,Frota,CAPEX,Localiza,319828.65,333028.94,operacoes_atendimento_2025.xlsx
+2025-01-01,Operações,CC-290,Pessoal Operações,PESSOAL,Folha de pagamento,1244800.0,1217900.0,pessoal_2025.csv
+2025-01-01,Tecnologia,CC-110,Infraestrutura,OPEX,Amazon Web Services,1156641.5,1059363.0,orcamento_tecnologia_2025.xlsx
+2025-01-01,Tecnologia,CC-110,Infraestrutura,OPEX,Microsoft,621223.42,603112.94,orcamento_tecnologia_2025.xlsx
+2025-01-01,Tecnologia,CC-120,Sistemas,OPEX,Salesforce,420574.37,397068.15,orcamento_tecnologia_2025.xlsx
+2025-01-01,Tecnologia,CC-120,Sistemas,OPEX,TOTVS,300422.28,294897.84,orcamento_tecnologia_2025.xlsx
+2025-01-01,Tecnologia,CC-130,Segurança da Informação,OPEX,Tempest Security,231613.69,230256.75,orcamento_tecnologia_2025.xlsx
+2025-01-01,Tecnologia,CC-140,Projetos de TI,CAPEX,Accenture,533392.13,503683.59,orcamento_tecnologia_2025.xlsx
+2025-01-01,Tecnologia,CC-140,Projetos de TI,CAPEX,Dell,384445.67,376473.44,orcamento_tecnologia_2025.xlsx
+2025-01-01,Tecnologia,CC-190,Pessoal Tecnologia,PESSOAL,Folha de pagamento,1608200.0,1683100.0,pessoal_2025.csv
+2025-02-01,Atendimento,CC-310,Central de Atendimento,OPEX,Atento,1041119.29,961022.29,operacoes_atendimento_2025.xlsx
+2025-02-01,Atendimento,CC-320,Canais Digitais,OPEX,Twilio,171630.08,169433.63,operacoes_atendimento_2025.xlsx
+2025-02-01,Atendimento,CC-320,Canais Digitais,OPEX,Zendesk,147920.04,152131.08,operacoes_atendimento_2025.xlsx
+2025-02-01,Atendimento,CC-390,Pessoal Atendimento,PESSOAL,Folha de pagamento,889000.0,866200.0,pessoal_2025.csv
+2025-02-01,Operações,CC-210,Rede de Prestadores,OPEX,Rede Credenciada Sudeste,1902871.72,2380108.19,operacoes_atendimento_2025.xlsx
+2025-02-01,Operações,CC-210,Rede de Prestadores,OPEX,Rede Credenciada Sul,1409619.3,1466373.22,operacoes_atendimento_2025.xlsx
+2025-02-01,Operações,CC-220,Logística de Peças,OPEX,Loggi,259128.08,258507.28,operacoes_atendimento_2025.xlsx
+2025-02-01,Operações,CC-230,Frota,CAPEX,Localiza,337041.4,337678.02,operacoes_atendimento_2025.xlsx
+2025-02-01,Operações,CC-290,Pessoal Operações,PESSOAL,Folha de pagamento,1241000.0,1236600.0,pessoal_2025.csv
+2025-02-01,Tecnologia,CC-110,Infraestrutura,OPEX,Amazon Web Services,1166772.16,1059285.39,orcamento_tecnologia_2025.xlsx
+2025-02-01,Tecnologia,CC-110,Infraestrutura,OPEX,Microsoft,590899.05,620670.98,orcamento_tecnologia_2025.xlsx
+2025-02-01,Tecnologia,CC-120,Sistemas,OPEX,Salesforce,424570.3,400762.79,orcamento_tecnologia_2025.xlsx
+2025-02-01,Tecnologia,CC-120,Sistemas,OPEX,TOTVS,294208.67,269235.45,orcamento_tecnologia_2025.xlsx
+2025-02-01,Tecnologia,CC-130,Segurança da Informação,OPEX,Tempest Security,250721.97,234804.55,orcamento_tecnologia_2025.xlsx
+2025-02-01,Tecnologia,CC-140,Projetos de TI,CAPEX,Accenture,505724.38,505734.44,orcamento_tecnologia_2025.xlsx
+2025-02-01,Tecnologia,CC-140,Projetos de TI,CAPEX,Dell,384568.35,357361.14,orcamento_tecnologia_2025.xlsx
+2025-02-01,Tecnologia,CC-190,Pessoal Tecnologia,PESSOAL,Folha de pagamento,1597500.0,1520600.0,pessoal_2025.csv
+2025-03-01,Atendimento,CC-310,Central de Atendimento,OPEX,Atento,1079220.51,1131603.8,operacoes_atendimento_2025.xlsx
+2025-03-01,Atendimento,CC-320,Canais Digitais,OPEX,Twilio,187368.17,177793.74,operacoes_atendimento_2025.xlsx
+2025-03-01,Atendimento,CC-320,Canais Digitais,OPEX,Zendesk,154760.7,147628.36,operacoes_atendimento_2025.xlsx
+2025-03-01,Atendimento,CC-390,Pessoal Atendimento,PESSOAL,Folha de pagamento,916900.0,900700.0,pessoal_2025.csv
+2025-03-01,Operações,CC-210,Rede de Prestadores,OPEX,Rede Credenciada Sudeste,1806153.23,1884040.07,operacoes_atendimento_2025.xlsx
+2025-03-01,Operações,CC-210,Rede de Prestadores,OPEX,Rede Credenciada Sul,1405709.72,1474858.53,operacoes_atendimento_2025.xlsx
+2025-03-01,Operações,CC-220,Logística de Peças,OPEX,Loggi,268292.62,256472.55,operacoes_atendimento_2025.xlsx
+2025-03-01,Operações,CC-230,Frota,CAPEX,Localiza,329852.77,319618.03,operacoes_atendimento_2025.xlsx
+2025-03-01,Operações,CC-290,Pessoal Operações,PESSOAL,Folha de pagamento,1272200.0,1285800.0,pessoal_2025.csv
+2025-03-01,Tecnologia,CC-110,Infraestrutura,OPEX,Amazon Web Services,1147424.71,1037798.76,orcamento_tecnologia_2025.xlsx
+2025-03-01,Tecnologia,CC-110,Infraestrutura,OPEX,Microsoft,595868.61,553067.51,orcamento_tecnologia_2025.xlsx
+2025-03-01,Tecnologia,CC-120,Sistemas,OPEX,Salesforce,423933.02,424851.22,orcamento_tecnologia_2025.xlsx
+2025-03-01,Tecnologia,CC-120,Sistemas,OPEX,TOTVS,285735.07,276997.62,orcamento_tecnologia_2025.xlsx
+2025-03-01,Tecnologia,CC-130,Segurança da Informação,OPEX,Tempest Security,233501.08,243260.72,orcamento_tecnologia_2025.xlsx
+2025-03-01,Tecnologia,CC-140,Projetos de TI,CAPEX,Accenture,507611.58,508689.05,orcamento_tecnologia_2025.xlsx
+2025-03-01,Tecnologia,CC-140,Projetos de TI,CAPEX,Dell,376857.38,370159.39,orcamento_tecnologia_2025.xlsx
+2025-03-01,Tecnologia,CC-190,Pessoal Tecnologia,PESSOAL,Folha de pagamento,1584200.0,1470300.0,pessoal_2025.csv
+2025-04-01,Atendimento,CC-310,Central de Atendimento,OPEX,Atento,1043718.42,1094054.32,operacoes_atendimento_2025.xlsx
+2025-04-01,Atendimento,CC-320,Canais Digitais,OPEX,Twilio,177019.56,181542.44,operacoes_atendimento_2025.xlsx
+2025-04-01,Atendimento,CC-320,Canais Digitais,OPEX,Zendesk,149083.1,148432.19,operacoes_atendimento_2025.xlsx
+2025-04-01,Atendimento,CC-390,Pessoal Atendimento,PESSOAL,Folha de pagamento,901100.0,950000.0,pessoal_2025.csv
+2025-04-01,Operações,CC-210,Rede de Prestadores,OPEX,Rede Credenciada Sudeste,1833150.01,1734264.42,operacoes_atendimento_2025.xlsx
+2025-04-01,Operações,CC-210,Rede de Prestadores,OPEX,Rede Credenciada Sul,1316708.85,1255957.07,operacoes_atendimento_2025.xlsx
+2025-04-01,Operações,CC-220,Logística de Peças,OPEX,Loggi,262166.88,240298.46,operacoes_atendimento_2025.xlsx
+2025-04-01,Operações,CC-230,Frota,CAPEX,Localiza,345201.22,325479.34,operacoes_atendimento_2025.xlsx
+2025-04-01,Operações,CC-290,Pessoal Operações,PESSOAL,Folha de pagamento,1261000.0,1183900.0,pessoal_2025.csv
+2025-04-01,Tecnologia,CC-110,Infraestrutura,OPEX,Amazon Web Services,1112427.74,1091998.14,orcamento_tecnologia_2025.xlsx
+2025-04-01,Tecnologia,CC-110,Infraestrutura,OPEX,Microsoft,601282.38,611335.38,orcamento_tecnologia_2025.xlsx
+2025-04-01,Tecnologia,CC-120,Sistemas,OPEX,Salesforce,403614.84,372836.63,orcamento_tecnologia_2025.xlsx
+2025-04-01,Tecnologia,CC-120,Sistemas,OPEX,TOTVS,311943.53,327440.86,orcamento_tecnologia_2025.xlsx
+2025-04-01,Tecnologia,CC-130,Segurança da Informação,OPEX,Tempest Security,246034.73,235327.55,orcamento_tecnologia_2025.xlsx
+2025-04-01,Tecnologia,CC-140,Projetos de TI,CAPEX,Accenture,507990.56,510531.58,orcamento_tecnologia_2025.xlsx
+2025-04-01,Tecnologia,CC-140,Projetos de TI,CAPEX,Dell,373577.97,340575.1,orcamento_tecnologia_2025.xlsx
+2025-04-01,Tecnologia,CC-190,Pessoal Tecnologia,PESSOAL,Folha de pagamento,1599500.0,1607400.0,pessoal_2025.csv
+2025-05-01,Atendimento,CC-310,Central de Atendimento,OPEX,Atento,1022316.96,921415.46,operacoes_atendimento_2025.xlsx
+2025-05-01,Atendimento,CC-320,Canais Digitais,OPEX,Twilio,185482.44,183590.67,operacoes_atendimento_2025.xlsx
+2025-05-01,Atendimento,CC-320,Canais Digitais,OPEX,Zendesk,144748.7,150057.15,operacoes_atendimento_2025.xlsx
+2025-05-01,Atendimento,CC-390,Pessoal Atendimento,PESSOAL,Folha de pagamento,887800.0,866800.0,pessoal_2025.csv
+2025-05-01,Operações,CC-210,Rede de Prestadores,OPEX,Rede Credenciada Sudeste,1818943.63,1677570.89,operacoes_atendimento_2025.xlsx
+2025-05-01,Operações,CC-210,Rede de Prestadores,OPEX,Rede Credenciada Sul,1300028.44,1315254.03,operacoes_atendimento_2025.xlsx
+2025-05-01,Operações,CC-220,Logística de Peças,OPEX,Loggi,268798.68,273285.46,operacoes_atendimento_2025.xlsx
+2025-05-01,Operações,CC-230,Frota,CAPEX,Localiza,323625.2,313997.14,operacoes_atendimento_2025.xlsx
+2025-05-01,Operações,CC-290,Pessoal Operações,PESSOAL,Folha de pagamento,1267800.0,1340400.0,pessoal_2025.csv
+2025-05-01,Tecnologia,CC-110,Infraestrutura,OPEX,Amazon Web Services,1092551.45,1119450.61,orcamento_tecnologia_2025.xlsx
+2025-05-01,Tecnologia,CC-110,Infraestrutura,OPEX,Microsoft,596562.5,587247.03,orcamento_tecnologia_2025.xlsx
+2025-05-01,Tecnologia,CC-120,Sistemas,OPEX,Salesforce,411802.48,393751.86,orcamento_tecnologia_2025.xlsx
+2025-05-01,Tecnologia,CC-120,Sistemas,OPEX,TOTVS,297232.92,312648.13,orcamento_tecnologia_2025.xlsx
+2025-05-01,Tecnologia,CC-130,Segurança da Informação,OPEX,Tempest Security,247010.91,250535.93,orcamento_tecnologia_2025.xlsx
+2025-05-01,Tecnologia,CC-140,Projetos de TI,CAPEX,Accenture,527268.93,504707.9,orcamento_tecnologia_2025.xlsx
+2025-05-01,Tecnologia,CC-140,Projetos de TI,CAPEX,Dell,390600.34,363001.45,orcamento_tecnologia_2025.xlsx
+2025-05-01,Tecnologia,CC-190,Pessoal Tecnologia,PESSOAL,Folha de pagamento,1586700.0,1649900.0,pessoal_2025.csv
+2025-06-01,Atendimento,CC-310,Central de Atendimento,OPEX,Atento,1102200.95,1032578.55,operacoes_atendimento_2025.xlsx
+2025-06-01,Atendimento,CC-320,Canais Digitais,OPEX,Twilio,173352.36,167994.33,operacoes_atendimento_2025.xlsx
+2025-06-01,Atendimento,CC-320,Canais Digitais,OPEX,Zendesk,143327.88,132962.16,operacoes_atendimento_2025.xlsx
+2025-06-01,Atendimento,CC-390,Pessoal Atendimento,PESSOAL,Folha de pagamento,887800.0,907900.0,pessoal_2025.csv
+2025-06-01,Operações,CC-210,Rede de Prestadores,OPEX,Rede Credenciada Sudeste,1949599.09,1947451.26,operacoes_atendimento_2025.xlsx
+2025-06-01,Operações,CC-210,Rede de Prestadores,OPEX,Rede Credenciada Sul,1317530.9,1327914.34,operacoes_atendimento_2025.xlsx
+2025-06-01,Operações,CC-220,Logística de Peças,OPEX,Loggi,272158.84,264688.42,operacoes_atendimento_2025.xlsx
+2025-06-01,Operações,CC-230,Frota,CAPEX,Localiza,341086.44,350429.19,operacoes_atendimento_2025.xlsx
+2025-06-01,Operações,CC-290,Pessoal Operações,PESSOAL,Folha de pagamento,1225800.0,1144800.0,pessoal_2025.csv
+2025-06-01,Tecnologia,CC-110,Infraestrutura,OPEX,Amazon Web Services,1204428.58,1121421.96,orcamento_tecnologia_2025.xlsx
+2025-06-01,Tecnologia,CC-110,Infraestrutura,OPEX,Microsoft,626560.09,617196.16,orcamento_tecnologia_2025.xlsx
+2025-06-01,Tecnologia,CC-120,Sistemas,OPEX,Salesforce,414086.18,421041.77,orcamento_tecnologia_2025.xlsx
+2025-06-01,Tecnologia,CC-120,Sistemas,OPEX,TOTVS,285994.47,296608.23,orcamento_tecnologia_2025.xlsx
+2025-06-01,Tecnologia,CC-130,Segurança da Informação,OPEX,Tempest Security,229860.06,225868.15,orcamento_tecnologia_2025.xlsx
+2025-06-01,Tecnologia,CC-140,Projetos de TI,CAPEX,Accenture,527948.8,538839.29,orcamento_tecnologia_2025.xlsx
+2025-06-01,Tecnologia,CC-140,Projetos de TI,CAPEX,Dell,397506.15,380050.53,orcamento_tecnologia_2025.xlsx
+2025-06-01,Tecnologia,CC-190,Pessoal Tecnologia,PESSOAL,Folha de pagamento,1586700.0,1639100.0,pessoal_2025.csv
+2025-07-01,Atendimento,CC-310,Central de Atendimento,OPEX,Atento,1046809.52,949466.58,operacoes_atendimento_2025.xlsx
+2025-07-01,Atendimento,CC-320,Canais Digitais,OPEX,Twilio,183288.87,174905.68,operacoes_atendimento_2025.xlsx
+2025-07-01,Atendimento,CC-320,Canais Digitais,OPEX,Zendesk,154114.37,141966.14,operacoes_atendimento_2025.xlsx
+2025-07-01,Atendimento,CC-390,Pessoal Atendimento,PESSOAL,Folha de pagamento,911100.0,951000.0,pessoal_2025.csv
+2025-07-01,Operações,CC-210,Rede de Prestadores,OPEX,Rede Credenciada Sudeste,1843679.18,1853530.51,operacoes_atendimento_2025.xlsx
+2025-07-01,Operações,CC-210,Rede de Prestadores,OPEX,Rede Credenciada Sul,1317004.88,1187749.52,operacoes_atendimento_2025.xlsx
+2025-07-01,Operações,CC-220,Logística de Peças,OPEX,Loggi,252485.14,228941.81,operacoes_atendimento_2025.xlsx
+2025-07-01,Operações,CC-230,Frota,CAPEX,Localiza,345579.67,313222.52,operacoes_atendimento_2025.xlsx
+2025-07-01,Operações,CC-290,Pessoal Operações,PESSOAL,Folha de pagamento,1255200.0,1304500.0,pessoal_2025.csv
+2025-07-01,Tecnologia,CC-110,Infraestrutura,OPEX,Amazon Web Services,1158016.51,1482603.22,orcamento_tecnologia_2025.xlsx
+2025-07-01,Tecnologia,CC-110,Infraestrutura,OPEX,Microsoft,596196.03,612608.51,orcamento_tecnologia_2025.xlsx
+2025-07-01,Tecnologia,CC-120,Sistemas,OPEX,Salesforce,396097.83,396028.8,orcamento_tecnologia_2025.xlsx
+2025-07-01,Tecnologia,CC-120,Sistemas,OPEX,TOTVS,291209.32,273206.48,orcamento_tecnologia_2025.xlsx
+2025-07-01,Tecnologia,CC-130,Segurança da Informação,OPEX,Tempest Security,240239.29,230413.54,orcamento_tecnologia_2025.xlsx
+2025-07-01,Tecnologia,CC-140,Projetos de TI,CAPEX,Accenture,522952.94,532700.26,orcamento_tecnologia_2025.xlsx
+2025-07-01,Tecnologia,CC-140,Projetos de TI,CAPEX,Dell,397609.88,408303.63,orcamento_tecnologia_2025.xlsx
+2025-07-01,Tecnologia,CC-190,Pessoal Tecnologia,PESSOAL,Folha de pagamento,1574600.0,1744800.0,pessoal_2025.csv
+2025-08-01,Atendimento,CC-310,Central de Atendimento,OPEX,Atento,1011732.26,950977.25,operacoes_atendimento_2025.xlsx
+2025-08-01,Atendimento,CC-320,Canais Digitais,OPEX,Twilio,185530.4,171940.53,operacoes_atendimento_2025.xlsx
+2025-08-01,Atendimento,CC-320,Canais Digitais,OPEX,Zendesk,154956.66,139886.8,operacoes_atendimento_2025.xlsx
+2025-08-01,Atendimento,CC-390,Pessoal Atendimento,PESSOAL,Folha de pagamento,899500.0,908800.0,pessoal_2025.csv
+2025-08-01,Operações,CC-210,Rede de Prestadores,OPEX,Rede Credenciada Sudeste,1865974.77,1869040.55,operacoes_atendimento_2025.xlsx
+2025-08-01,Operações,CC-210,Rede de Prestadores,OPEX,Rede Credenciada Sul,1341258.6,1243763.99,operacoes_atendimento_2025.xlsx
+2025-08-01,Operações,CC-220,Logística de Peças,OPEX,Loggi,263383.81,275313.19,operacoes_atendimento_2025.xlsx
+2025-08-01,Operações,CC-230,Frota,CAPEX,Localiza,334700.14,317300.21,operacoes_atendimento_2025.xlsx
+2025-08-01,Operações,CC-290,Pessoal Operações,PESSOAL,Folha de pagamento,1244800.0,1154600.0,pessoal_2025.csv
+2025-08-01,Tecnologia,CC-110,Infraestrutura,OPEX,Amazon Web Services,1100065.35,1499737.55,orcamento_tecnologia_2025.xlsx
+2025-08-01,Tecnologia,CC-110,Infraestrutura,OPEX,Microsoft,597439.0,575848.8,orcamento_tecnologia_2025.xlsx
+2025-08-01,Tecnologia,CC-120,Sistemas,OPEX,Salesforce,400977.64,412939.72,orcamento_tecnologia_2025.xlsx
+2025-08-01,Tecnologia,CC-120,Sistemas,OPEX,TOTVS,291402.31,276952.66,orcamento_tecnologia_2025.xlsx
+2025-08-01,Tecnologia,CC-130,Segurança da Informação,OPEX,Tempest Security,233773.31,228182.35,orcamento_tecnologia_2025.xlsx
+2025-08-01,Tecnologia,CC-140,Projetos de TI,CAPEX,Accenture,516517.59,545006.24,orcamento_tecnologia_2025.xlsx
+2025-08-01,Tecnologia,CC-140,Projetos de TI,CAPEX,Dell,395421.14,359673.1,orcamento_tecnologia_2025.xlsx
+2025-08-01,Tecnologia,CC-190,Pessoal Tecnologia,PESSOAL,Folha de pagamento,1582400.0,1636500.0,pessoal_2025.csv
+2025-09-01,Atendimento,CC-310,Central de Atendimento,OPEX,Atento,1054559.91,1115628.53,operacoes_atendimento_2025.xlsx
+2025-09-01,Atendimento,CC-320,Canais Digitais,OPEX,Twilio,181668.66,165331.64,operacoes_atendimento_2025.xlsx
+2025-09-01,Atendimento,CC-320,Canais Digitais,OPEX,Zendesk,150616.33,150445.82,operacoes_atendimento_2025.xlsx
+2025-09-01,Atendimento,CC-390,Pessoal Atendimento,PESSOAL,Folha de pagamento,905900.0,859800.0,pessoal_2025.csv
+2025-09-01,Operações,CC-210,Rede de Prestadores,OPEX,Rede Credenciada Sudeste,1836735.26,1909877.03,operacoes_atendimento_2025.xlsx
+2025-09-01,Operações,CC-210,Rede de Prestadores,OPEX,Rede Credenciada Sul,1369845.71,1418255.99,operacoes_atendimento_2025.xlsx
+2025-09-01,Operações,CC-220,Logística de Peças,OPEX,Loggi,266231.83,244836.61,operacoes_atendimento_2025.xlsx
+2025-09-01,Operações,CC-230,Frota,CAPEX,Localiza,322362.73,305708.29,operacoes_atendimento_2025.xlsx
+2025-09-01,Operações,CC-290,Pessoal Operações,PESSOAL,Folha de pagamento,1225500.0,1124400.0,pessoal_2025.csv
+2025-09-01,Tecnologia,CC-110,Infraestrutura,OPEX,Amazon Web Services,1138600.37,1602006.39,orcamento_tecnologia_2025.xlsx
+2025-09-01,Tecnologia,CC-110,Infraestrutura,OPEX,Microsoft,649075.73,591685.16,orcamento_tecnologia_2025.xlsx
+2025-09-01,Tecnologia,CC-120,Sistemas,OPEX,Salesforce,403078.48,397538.76,orcamento_tecnologia_2025.xlsx
+2025-09-01,Tecnologia,CC-120,Sistemas,OPEX,TOTVS,303961.62,306720.87,orcamento_tecnologia_2025.xlsx
+2025-09-01,Tecnologia,CC-130,Segurança da Informação,OPEX,Tempest Security,238051.43,224144.2,orcamento_tecnologia_2025.xlsx
+2025-09-01,Tecnologia,CC-140,Projetos de TI,CAPEX,Accenture,534276.78,530761.5,orcamento_tecnologia_2025.xlsx
+2025-09-01,Tecnologia,CC-140,Projetos de TI,CAPEX,Dell,366915.34,378714.22,orcamento_tecnologia_2025.xlsx
+2025-09-01,Tecnologia,CC-190,Pessoal Tecnologia,PESSOAL,Folha de pagamento,1582400.0,1810600.0,pessoal_2025.csv
+2025-10-01,Atendimento,CC-310,Central de Atendimento,OPEX,Atento,1049323.41,988838.85,operacoes_atendimento_2025.xlsx
+2025-10-01,Atendimento,CC-320,Canais Digitais,OPEX,Twilio,181093.32,165047.56,operacoes_atendimento_2025.xlsx
+2025-10-01,Atendimento,CC-320,Canais Digitais,OPEX,Zendesk,154023.09,163232.92,operacoes_atendimento_2025.xlsx
+2025-10-01,Atendimento,CC-390,Pessoal Atendimento,PESSOAL,Folha de pagamento,917600.0,874300.0,pessoal_2025.csv
+2025-10-01,Operações,CC-210,Rede de Prestadores,OPEX,Rede Credenciada Sudeste,1845831.95,1753925.21,operacoes_atendimento_2025.xlsx
+2025-10-01,Operações,CC-210,Rede de Prestadores,OPEX,Rede Credenciada Sul,1371484.15,1428655.11,operacoes_atendimento_2025.xlsx
+2025-10-01,Operações,CC-220,Logística de Peças,OPEX,Loggi,248336.39,244185.92,operacoes_atendimento_2025.xlsx
+2025-10-01,Operações,CC-230,Frota,CAPEX,Localiza,317114.94,318306.95,operacoes_atendimento_2025.xlsx
+2025-10-01,Operações,CC-290,Pessoal Operações,PESSOAL,Folha de pagamento,1259600.0,1278200.0,pessoal_2025.csv
+2025-10-01,Tecnologia,CC-110,Infraestrutura,OPEX,Amazon Web Services,1097485.41,1536972.06,orcamento_tecnologia_2025.xlsx
+2025-10-01,Tecnologia,CC-110,Infraestrutura,OPEX,Microsoft,594368.9,606099.93,orcamento_tecnologia_2025.xlsx
+2025-10-01,Tecnologia,CC-120,Sistemas,OPEX,Salesforce,404302.68,400823.71,orcamento_tecnologia_2025.xlsx
+2025-10-01,Tecnologia,CC-120,Sistemas,OPEX,TOTVS,310642.2,328315.99,orcamento_tecnologia_2025.xlsx
+2025-10-01,Tecnologia,CC-130,Segurança da Informação,OPEX,Tempest Security,247189.43,225106.69,orcamento_tecnologia_2025.xlsx
+2025-10-01,Tecnologia,CC-140,Projetos de TI,CAPEX,Accenture,523211.34,229430.89,orcamento_tecnologia_2025.xlsx
+2025-10-01,Tecnologia,CC-140,Projetos de TI,CAPEX,Dell,393747.47,412936.05,orcamento_tecnologia_2025.xlsx
+2025-10-01,Tecnologia,CC-190,Pessoal Tecnologia,PESSOAL,Folha de pagamento,1603800.0,1857300.0,pessoal_2025.csv
+2025-11-01,Atendimento,CC-310,Central de Atendimento,OPEX,Atento,1050625.07,1009726.57,operacoes_atendimento_2025.xlsx
+2025-11-01,Atendimento,CC-320,Canais Digitais,OPEX,Twilio,181743.74,163849.54,operacoes_atendimento_2025.xlsx
+2025-11-01,Atendimento,CC-320,Canais Digitais,OPEX,Zendesk,155518.09,163747.03,operacoes_atendimento_2025.xlsx
+2025-11-01,Atendimento,CC-390,Pessoal Atendimento,PESSOAL,Folha de pagamento,901900.0,947000.0,pessoal_2025.csv
+2025-11-01,Operações,CC-210,Rede de Prestadores,OPEX,Rede Credenciada Sudeste,1986860.89,1926587.67,operacoes_atendimento_2025.xlsx
+2025-11-01,Operações,CC-210,Rede de Prestadores,OPEX,Rede Credenciada Sul,1365130.1,1444515.59,operacoes_atendimento_2025.xlsx
+2025-11-01,Operações,CC-220,Logística de Peças,OPEX,Loggi,270947.76,257658.33,operacoes_atendimento_2025.xlsx
+2025-11-01,Operações,CC-230,Frota,CAPEX,Localiza,327505.83,301318.32,operacoes_atendimento_2025.xlsx
+2025-11-01,Operações,CC-290,Pessoal Operações,PESSOAL,Folha de pagamento,1248100.0,1170100.0,pessoal_2025.csv
+2025-11-01,Tecnologia,CC-110,Infraestrutura,OPEX,Amazon Web Services,1180735.96,1596581.69,orcamento_tecnologia_2025.xlsx
+2025-11-01,Tecnologia,CC-110,Infraestrutura,OPEX,Microsoft,625349.34,605998.48,orcamento_tecnologia_2025.xlsx
+2025-11-01,Tecnologia,CC-120,Sistemas,OPEX,Salesforce,412368.01,404273.14,orcamento_tecnologia_2025.xlsx
+2025-11-01,Tecnologia,CC-120,Sistemas,OPEX,TOTVS,313751.94,319025.57,orcamento_tecnologia_2025.xlsx
+2025-11-01,Tecnologia,CC-130,Segurança da Informação,OPEX,Tempest Security,247224.55,259344.74,orcamento_tecnologia_2025.xlsx
+2025-11-01,Tecnologia,CC-140,Projetos de TI,CAPEX,Accenture,528650.79,243963.06,orcamento_tecnologia_2025.xlsx
+2025-11-01,Tecnologia,CC-140,Projetos de TI,CAPEX,Dell,373697.29,343592.08,orcamento_tecnologia_2025.xlsx
+2025-11-01,Tecnologia,CC-190,Pessoal Tecnologia,PESSOAL,Folha de pagamento,1570400.0,1642000.0,pessoal_2025.csv
+2025-12-01,Atendimento,CC-310,Central de Atendimento,OPEX,Atento,1095557.9,1101231.67,operacoes_atendimento_2025.xlsx
+2025-12-01,Atendimento,CC-320,Canais Digitais,OPEX,Twilio,174787.17,182612.48,operacoes_atendimento_2025.xlsx
+2025-12-01,Atendimento,CC-320,Canais Digitais,OPEX,Zendesk,149700.52,150267.95,operacoes_atendimento_2025.xlsx
+2025-12-01,Atendimento,CC-390,Pessoal Atendimento,PESSOAL,Folha de pagamento,916000.0,867600.0,pessoal_2025.csv
+2025-12-01,Operações,CC-210,Rede de Prestadores,OPEX,Rede Credenciada Sudeste,1925870.96,2446980.43,operacoes_atendimento_2025.xlsx
+2025-12-01,Operações,CC-210,Rede de Prestadores,OPEX,Rede Credenciada Sul,1375035.93,1418575.6,operacoes_atendimento_2025.xlsx
+2025-12-01,Operações,CC-220,Logística de Peças,OPEX,Loggi,257312.01,236559.33,operacoes_atendimento_2025.xlsx
+2025-12-01,Operações,CC-230,Frota,CAPEX,Localiza,344467.21,340844.24,operacoes_atendimento_2025.xlsx
+2025-12-01,Operações,CC-290,Pessoal Operações,PESSOAL,Folha de pagamento,1238000.0,1276500.0,pessoal_2025.csv
+2025-12-01,Tecnologia,CC-110,Infraestrutura,OPEX,Amazon Web Services,1205430.46,1684474.43,orcamento_tecnologia_2025.xlsx
+2025-12-01,Tecnologia,CC-110,Infraestrutura,OPEX,Microsoft,636437.25,663826.67,orcamento_tecnologia_2025.xlsx
+2025-12-01,Tecnologia,CC-120,Sistemas,OPEX,Salesforce,416830.25,400735.53,orcamento_tecnologia_2025.xlsx
+2025-12-01,Tecnologia,CC-120,Sistemas,OPEX,TOTVS,289534.61,275399.13,orcamento_tecnologia_2025.xlsx
+2025-12-01,Tecnologia,CC-130,Segurança da Informação,OPEX,Tempest Security,244208.7,231805.45,orcamento_tecnologia_2025.xlsx
+2025-12-01,Tecnologia,CC-140,Projetos de TI,CAPEX,Accenture,504306.84,233245.52,orcamento_tecnologia_2025.xlsx
+2025-12-01,Tecnologia,CC-140,Projetos de TI,CAPEX,Dell,389076.0,392921.57,orcamento_tecnologia_2025.xlsx
+2025-12-01,Tecnologia,CC-190,Pessoal Tecnologia,PESSOAL,Folha de pagamento,1608200.0,1873400.0,pessoal_2025.csv

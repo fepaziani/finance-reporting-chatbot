@@ -1,0 +1,40 @@
+# Ten questions with a reference query each. run_eval.py asks the assistant every
+# question and checks whether the last query it ran returns the same numbers.
+- question: Qual foi o orçamento total de 2025 e quanto foi realizado?
+  gold: SELECT SUM(budget_brl) AS budget, SUM(actual_brl) AS actual FROM fact_budget
+- question: Qual diretoria mais estourou o orçamento em 2025, em reais?
+  gold: >
+    SELECT directorate, SUM(actual_brl) - SUM(budget_brl) AS variance FROM fact_budget
+    GROUP BY directorate ORDER BY variance DESC LIMIT 1
+- question: Quais são os três fornecedores com maior estouro no ano?
+  gold: >
+    SELECT supplier, SUM(actual_brl) - SUM(budget_brl) AS variance FROM fact_budget
+    GROUP BY supplier ORDER BY variance DESC LIMIT 3
+- question: Quanto gastamos com a Amazon Web Services no segundo semestre?
+  gold: >
+    SELECT SUM(actual_brl) AS actual FROM fact_budget
+    WHERE supplier = 'Amazon Web Services' AND month >= DATE '2025-07-01'
+- question: Em que mês o realizado total ficou mais acima do orçado?
+  gold: >
+    SELECT month, SUM(actual_brl) - SUM(budget_brl) AS variance FROM fact_budget
+    GROUP BY month ORDER BY variance DESC LIMIT 1
+- question: Qual a variação percentual do CAPEX no ano?
+  gold: >
+    SELECT (SUM(actual_brl) / SUM(budget_brl) - 1) * 100 AS variance_pct FROM fact_budget
+    WHERE nature = 'CAPEX'
+- question: How much did payroll cost in Q1 compared with the budget?
+  gold: >
+    SELECT SUM(budget_brl) AS budget, SUM(actual_brl) AS actual FROM fact_budget
+    WHERE nature = 'PESSOAL' AND month < DATE '2025-04-01'
+- question: Qual centro de custo da diretoria de Operações teve o maior realizado?
+  gold: >
+    SELECT cost_centre_code, cost_centre, SUM(actual_brl) AS actual FROM fact_budget
+    WHERE directorate = 'Operações' GROUP BY 1, 2 ORDER BY actual DESC LIMIT 1
+- question: Quantos fornecedores ficaram abaixo do orçamento no ano?
+  gold: >
+    SELECT COUNT(*) AS suppliers FROM (SELECT supplier FROM fact_budget GROUP BY supplier
+    HAVING SUM(actual_brl) < SUM(budget_brl))
+- question: Qual foi o realizado da Accenture no quarto trimestre e quanto estava orçado?
+  gold: >
+    SELECT SUM(budget_brl) AS budget, SUM(actual_brl) AS actual FROM fact_budget
+    WHERE supplier = 'Accenture' AND month >= DATE '2025-10-01'
