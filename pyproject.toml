@@ -1,0 +1,10 @@
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["E731", "E501", "E741", "B905"]  # long data literals and short loop names are fine here
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

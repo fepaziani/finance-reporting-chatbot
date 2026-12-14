@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+      - run: pip install -r requirements.txt ruff
+      - run: ruff check .
+      - name: Build the warehouse from the raw files
+        run: |
+          python data/generate_sources.py
+          python -m etl.pipeline
+      - run: python -m eval.run_eval --gold-only
+      - run: pytest -q
+      - name: The dashboard starts and serves
+        run: |
+          streamlit run app.py --server.headless true --server.port 8501 &
+          for i in $(seq 1 30); do curl -sf http://localhost:8501/_stcore/health && exit 0; sleep 1; done
+          exit 1
