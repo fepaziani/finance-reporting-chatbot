@@ -51,17 +51,22 @@ HEADCOUNT = [  # directorate, cost centre, monthly payroll budget in R$
 ]
 
 
+# The stories hidden in the data: (match on supplier or cost centre, months, shift in actual/budget, why).
+# They are the answer key for the anomaly detector's evaluation (analysis/anomalies.py).
+PLANTED = [
+    ("Amazon Web Services", tuple(range(7, 13)), +0.35, "cloud bill jumps after a migration in July"),
+    ("Rede Credenciada Sudeste", (1, 2, 12), +0.22, "seasonal peak of home-assistance calls"),
+    ("Accenture", (10, 11, 12), -0.55, "project paused in Q4"),
+    ("CC-190 Pessoal Tecnologia", tuple(range(5, 13)), +0.12, "hires ahead of plan"),
+]
+
+
 def actual_for(supplier: str, cost_centre: str, month: int, budget: float, rng: random.Random) -> float:
-    """Actuals track the budget with noise, plus three stories worth finding."""
+    """Actuals track the budget with noise, plus the PLANTED stories."""
     factor = rng.uniform(0.9, 1.06)
-    if supplier == "Amazon Web Services" and month >= 7:
-        factor += 0.35          # cloud bill jumps after a migration in July
-    if supplier == "Rede Credenciada Sudeste" and month in (1, 2, 12):
-        factor += 0.22          # seasonal peak of home-assistance calls
-    if supplier == "Accenture" and month >= 10:
-        factor -= 0.55          # project paused in Q4
-    if cost_centre == "CC-190 Pessoal Tecnologia" and month >= 5:
-        factor += 0.12          # hires ahead of plan
+    for key, months, shift, _ in PLANTED:
+        if key in (supplier, cost_centre) and month in months:
+            factor += shift
     return round(budget * factor, 2)
 
 
